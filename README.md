@@ -1,16 +1,18 @@
-## Hi there 👋
+### Olá! 👋
 
-<!--
-**izaamc/izaamc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou acadêmica de Análise e Desenvolvimento de Sistemas e desenvolvedora 
+web freelance, baseada em Uberlândia-MG.
 
-Here are some ideas to get you started:
+Trabalho com HTML, CSS e JavaScript no desenvolvimento de sites para 
+pequenos negócios, unindo teoria acadêmica com entregas práticas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Como trabalho:**
+- 🗣️ Comunicação direta — não hesito em alinhar cedo para garantir agilidade
+- 🎯 Organizada e proativa
+- 📈 Encaro feedback como caminho para excelência técnica
+
+**Stack:** HTML5 · CSS3 · JavaScript · GitHub Pages
+
+📫 Aberta a projetos freelance e oportunidades de aprendizado prático
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5534988590371?text=Ol%C3%A1%21%20Vi%20seu%20GitHub%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto)
